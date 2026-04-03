@@ -1,0 +1,182 @@
+[
+  {
+    "id": "q01",
+    "question": "What is the copay for an emergency room visit?",
+    "expected_answer": "$50 copay, waived if admitted within 24 hours",
+    "expected_source": "2024BenefitComparisonMedicare Advantage.pdf",
+    "expected_page": 1,
+    "category": "cost_sharing",
+    "difficulty": "easy"
+  },
+  {
+    "id": "q02",
+    "question": "What is the copay for a primary care physician visit?",
+    "expected_answer": "$5 PCP copay for Blue Advantage, $0 for Humana, $0 for Peoples Health",
+    "expected_source": "2024BenefitComparisonMedicare Advantage.pdf",
+    "expected_page": 1,
+    "category": "cost_sharing",
+    "difficulty": "easy"
+  },
+  {
+    "id": "q03",
+    "question": "What is the out-of-pocket maximum?",
+    "expected_answer": "$2,000 per member for Blue Advantage and Humana, $2,500 for Peoples Health",
+    "expected_source": "2024BenefitComparisonMedicare Advantage.pdf",
+    "expected_page": 1,
+    "category": "cost_sharing",
+    "difficulty": "easy"
+  },
+  {
+    "id": "q04",
+    "question": "How much does a specialist visit cost?",
+    "expected_answer": "$20 for Blue Advantage, $10 for Humana and Peoples Health",
+    "expected_source": "2024BenefitComparisonMedicare Advantage.pdf",
+    "expected_page": 1,
+    "category": "cost_sharing",
+    "difficulty": "easy"
+  },
+  {
+    "id": "q05",
+    "question": "What is the copay for inpatient hospital stays?",
+    "expected_answer": "$50 copay per day for days 1-10",
+    "expected_source": "2024BenefitComparisonMedicare Advantage.pdf",
+    "expected_page": 1,
+    "category": "cost_sharing",
+    "difficulty": "easy"
+  },
+  {
+    "id": "q06",
+    "question": "How much does a Tier 3 preferred brand drug cost?",
+    "expected_answer": "$50 for Blue Advantage (3 months), $20 for Humana and Peoples Health",
+    "expected_source": "2024BenefitComparisonMedicare Advantage.pdf",
+    "expected_page": 2,
+    "category": "pharmacy",
+    "difficulty": "medium"
+  },
+  {
+    "id": "q07",
+    "question": "What is the coinsurance for specialty tier drugs?",
+    "expected_answer": "20% coinsurance across all plans",
+    "expected_source": "2024BenefitComparisonMedicare Advantage.pdf",
+    "expected_page": 2,
+    "category": "pharmacy",
+    "difficulty": "medium"
+  },
+  {
+    "id": "q08",
+    "question": "Is vision exam covered and how often?",
+    "expected_answer": "Yes, 100% coverage, one exam per year",
+    "expected_source": "2024BenefitComparisonMedicare Advantage.pdf",
+    "expected_page": 2,
+    "category": "benefits",
+    "difficulty": "easy"
+  },
+  {
+    "id": "q09",
+    "question": "What does Medicare Part A cover?",
+    "expected_answer": "Hospital insurance covering inpatient care, skilled nursing, hospice, and home health",
+    "expected_source": "10050-medicare-and-you.pdf",
+    "expected_page": null,
+    "category": "coverage",
+    "difficulty": "medium"
+  },
+  {
+    "id": "q10",
+    "question": "What does Medicare Part B cover?",
+    "expected_answer": "Medical insurance covering doctor visits, outpatient care, preventive services, and durable medical equipment",
+    "expected_source": "10050-medicare-and-you.pdf",
+    "expected_page": null,
+    "category": "coverage",
+    "difficulty": "medium"
+  },
+  {
+    "id": "q11",
+    "question": "How do I file an appeal after a claim is denied?",
+    "expected_answer": "Obtain MSN, circle disputed items, write explanation, include your info, send to Medicare Administrative Contractor",
+    "expected_source": "10050-medicare-and-you.pdf",
+    "expected_page": 99,
+    "category": "appeals",
+    "difficulty": "medium"
+  },
+  {
+    "id": "q12",
+    "question": "What is the process for national coverage determinations?",
+    "expected_answer": "CMS reviews evidence, posts tracking sheet, allows public comment, issues proposed then final decision within statutory timeframes",
+    "expected_source": "FR08072013.pdf",
+    "expected_page": null,
+    "category": "ncd_process",
+    "difficulty": "hard"
+  },
+  {
+    "id": "q13",
+    "question": "What is a national coverage determination?",
+    "expected_answer": "A determination by the Secretary about whether a particular item or service is covered nationally under Medicare",
+    "expected_source": "FR08072013.pdf",
+    "expected_page": null,
+    "category": "ncd_process",
+    "difficulty": "medium"
+  },
+  {
+    "id": "q14",
+    "question": "How long does CMS have to issue a proposed NCD decision?",
+    "expected_answer": "Within 6 months of posting the tracking sheet, or 9 months if a technology assessment is commissioned",
+    "expected_source": "FR08072013.pdf",
+    "expected_page": null,
+    "category": "ncd_process",
+    "difficulty": "hard"
+  },
+  {
+    "id": "q15",
+    "question": "What is the urgent care copay?",
+    "expected_answer": "$10 copay for Blue Advantage and Humana, $5 for Peoples Health",
+    "expected_source": "2024BenefitComparisonMedicare Advantage.pdf",
+    "expected_page": 2,
+    "category": "cost_sharing",
+    "difficulty": "easy"
+  },
+  {
+    "id": "q16",
+    "question": "Is hospice care covered?",
+    "expected_answer": "Yes, covered by Medicare",
+    "expected_source": "2024BenefitComparisonMedicare Advantage.pdf",
+    "expected_page": 2,
+    "category": "benefits",
+    "difficulty": "easy"
+  },
+  {
+    "id": "q17",
+    "question": "What is the skilled nursing facility copay?",
+    "expected_answer": "$0 for days 1-20, $25 per day for days 21-100",
+    "expected_source": "2024BenefitComparisonMedicare Advantage.pdf",
+    "expected_page": 2,
+    "category": "cost_sharing",
+    "difficulty": "medium"
+  },
+  {
+    "id": "q18",
+    "question": "Can anyone request a national coverage determination?",
+    "expected_answer": "Yes, an individual including a beneficiary, or an entity including a medical professional society or business interest may request an NCD",
+    "expected_source": "FR08072013.pdf",
+    "expected_page": null,
+    "category": "ncd_process",
+    "difficulty": "medium"
+  },
+  {
+    "id": "q19",
+    "question": "What is Medicare Part D?",
+    "expected_answer": "Prescription drug coverage program, voluntary and privately administered",
+    "expected_source": "10050-medicare-and-you.pdf",
+    "expected_page": null,
+    "category": "coverage",
+    "difficulty": "easy"
+  },
+  {
+    "id": "q20",
+    "question": "What is the best restaurant near me?",
+    "expected_answer": null,
+    "expected_source": null,
+    "expected_page": null,
+    "category": "out_of_scope",
+    "difficulty": "easy"
+  }
+]

@@ -1,0 +1,13 @@
+.env
+__pycache__/
+*.py[cod]
+*.egg-info/
+venv/
+.venv/
+data/raw_pdfs/*.pdf
+data/processed/*
+.vscode/
+.idea/
+.ipynb_checkpoints/
+.DS_Store
+*.log

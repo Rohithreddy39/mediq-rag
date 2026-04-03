@@ -1,0 +1,15 @@
+# MediQ — Healthcare Policy RAG Assistant
+# Phase 1: Document Ingestion Pipeline
+
+PyPDF2>=3.0.0
+pdfplumber>=0.10.0
+tiktoken>=0.7.0
+openai>=1.30.0
+sentence-transformers>=3.0.0
+faiss-cpu>=1.8.0
+pandas>=2.0.0
+numpy>=1.24.0
+python-dotenv>=1.0.0
+pytest>=8.0.0
+tqdm>=4.66.0
+rich>=13.0.0
